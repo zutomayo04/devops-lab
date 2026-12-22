@@ -1,0 +1,11 @@
+# 系统和编辑器
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+
+# 实验产物
+*.log
+*.tar.gz
+backup/
+tmp/
